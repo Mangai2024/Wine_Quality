@@ -1,4 +1,4 @@
-Wine Quality Prediction (Regression)
+🍷 Wine Quality Prediction (Regression)
 
 This project predicts wine quality using Random Forest and XGBoost regression models.
 It is implemented in Google Colab for easy execution.
@@ -18,16 +18,15 @@ pip install pandas numpy scikit-learn xgboost
 
 Open the Colab notebook and run all cells:
 
-
 📊 Evaluation Metrics
 
-Mean Absolute Error (MAE)
+MAE → Mean Absolute Error
 
-Mean Squared Error (MSE)
+MSE → Mean Squared Error
 
-Root Mean Squared Error (RMSE)
+RMSE → Root Mean Squared Error
 
-R² Score
+R² Score → Variance explained
 
 ✅ Example Output
 --- Random Forest (Tuned) ---
@@ -44,15 +43,14 @@ R2 Score: 0.39
 
 ❓ Why Accuracy is Low (Even After Tuning)
 
-Dataset limitation: The wine quality scores are integers (3–9) based on human taste, which is subjective.
+Dataset limitation → Wine quality scores are based on human taste (subjective).
 
-Weak correlations: Many features do not strongly explain the quality.
+Weak correlations → Many features don’t strongly explain quality.
 
-Small dataset: Around 1,000 rows only, which limits model learning.
+Small dataset → Only ~1,000 rows, which limits model learning.
 
-Because of this, even advanced models like XGBoost usually give R² around 0.3–0.5.
-
-👉 This is normal for the Wine Quality dataset, not a mistake in the model.
+➡️ Because of this, even tuned models like Random Forest and XGBoost usually give R² ~0.3–0.5.
+This is normal for this dataset, not a mistake in the code.
 
 📄 License
 
